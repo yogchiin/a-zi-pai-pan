@@ -6,9 +6,6 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>八字排盘</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#eef1ef; --panel:#fbfcfb; --panel2:#f2f5f3; --ink:#1c2622; --muted:#5d6d66;
@@ -30,21 +27,21 @@
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:var(--bg); color:var(--ink);
-    font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
     font-size:15px; line-height:1.45;
     padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
   }
   main{max-width:1060px;margin:0 auto;padding:14px 14px 36px}
-  .serif{font-family:"Noto Serif SC","Songti SC",serif}
+  .serif{font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif}
   section{margin-top:16px}
-  h2{font-family:"Noto Serif SC",serif;font-size:19px;margin:0 0 4px;letter-spacing:.04em}
+  h2{font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;font-size:19px;margin:0 0 4px;letter-spacing:.04em}
   .sub{color:var(--muted);font-size:13px;margin:0 0 9px}
 
   /* ---------- 输入 ---------- */
   .input-panel{padding:0}
   /* 日期 / 时间 / 乾坤 / 地点四个模块同一行，各自成框，一眼分清 */
   /* 地点栏最宽：省 市 县/区全名要在一行里显示全；时间栏须够宽，时、分两位数字加下拉箭头要显示全 */
-  .form-grid{display:grid;grid-template-columns:minmax(200px,1fr) minmax(152px,.68fr) minmax(108px,.54fr) minmax(228px,1.42fr);gap:10px;align-items:stretch}
+  .form-grid{display:grid;grid-template-columns:minmax(216px,1.05fr) minmax(152px,.68fr) minmax(108px,.54fr) minmax(216px,1.35fr);gap:10px;align-items:stretch}
   .field>label{white-space:nowrap}
   .field{display:flex;flex-direction:column;gap:8px;min-width:0;position:relative;
     background:var(--panel);border:1px solid var(--line-strong);border-radius:12px;
@@ -118,7 +115,7 @@
   .el-metal{color:var(--el-metal)}
   .el-water{color:var(--el-water)}
   table.pan{--pan-font:15px;--pan-ink:#141414;border-collapse:collapse;width:100%;table-layout:fixed;
-    font-family:"Noto Serif SC","Songti SC",serif;font-size:var(--pan-font);font-weight:700;color:var(--pan-ink)}
+    font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;font-size:var(--pan-font);font-weight:700;color:var(--pan-ink)}
   @media (prefers-color-scheme:dark){table.pan{--pan-ink:#f0f0f0}}
   table.pan th,table.pan td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:6px 4px;text-align:center;vertical-align:middle;word-break:break-all;
     font-family:inherit;font-size:var(--pan-font);font-weight:700;color:var(--pan-ink)}
@@ -142,7 +139,7 @@
   .xun-stack>span{display:block;padding:6px 4px}
   .xun-stack>span:first-child{border-bottom:1px dashed var(--line-strong)}
   .where{font-size:13px;line-height:1.5}
-  .where .big{font-family:"Noto Serif SC",serif;font-weight:700;font-size:14.5px}
+  .where .big{font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;font-weight:700;font-size:14.5px}
   .zao{font-family:inherit;font-weight:700;font-size:calc(var(--pan-font) + 4px);letter-spacing:.08em}
   td.small{font-size:var(--pan-font)}
   .canggan{font-size:13px;line-height:1.65}
@@ -156,7 +153,7 @@
   .gong-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
   .gong{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;position:relative}
   .gong .gname{font-size:13px;color:var(--muted)}
-  .gong .ggz{font-family:"Noto Serif SC",serif;font-weight:900;font-size:24px;line-height:1.12}
+  .gong .ggz{font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;font-weight:900;font-size:24px;line-height:1.12}
   .gong .gmeta{font-size:12px;color:var(--muted)}
   .gong.is-ming{border-color:var(--accent);background:var(--accent-soft)}
   .gong.is-ming .gname{color:var(--accent);font-weight:700}
@@ -170,7 +167,7 @@
   /* ---------- 大运 ---------- */
   .dayun-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
   .dy{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 8px;text-align:center}
-  .dy .dgz{font-family:"Noto Serif SC",serif;font-weight:900;font-size:22px;line-height:1.18}
+  .dy .dgz{font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;font-weight:900;font-size:22px;line-height:1.18}
   .dy .dmeta{font-size:12px;color:var(--muted);line-height:1.6}
 
   /* ---------- 推导 ---------- */
@@ -198,23 +195,55 @@
     .seg.small{width:102px}
     .field>label,.date-head>label{font-size:12.5px}
   }
-  /* 手机窄屏才换行：日期整行、时间与乾坤并排、地点整行 */
-  @media (max-width:640px){
-    .form-grid{grid-template-columns:1.05fr .95fr;gap:12px 10px}
-    .field.wide,.field.full{grid-column:1/-1}
-  }
   @media (max-width:720px){
     .gong-grid{grid-template-columns:repeat(3,1fr)}
     .dayun-grid{grid-template-columns:repeat(3,1fr)}
-    table.pan{--pan-font:13px}
-    table.pan td.rowlabel,table.pan th.rowlabel{width:19%}
     .canggan{font-size:12px}
     .where{font-size:12px}
-    .gz{--gz-size:19px}
   }
-  @media (max-width:430px){
+  /* 手机端：日期整行、时间与乾坤并排、地点整行；输入区收紧，主盘字号随屏宽放大到看得清，
+     纳音三字在一格内不折行；输入字号 16px，点输入框时页面不自动放大 */
+  @media (max-width:640px){
+    main{padding:10px 10px 30px}
+    section{margin-top:12px}
+    h2{font-size:18px}
+    .form-grid{grid-template-columns:1.08fr .92fr;gap:8px}
+    .field.wide,.field.full{grid-column:1/-1}
+    .field{padding:8px 10px;gap:6px;border-radius:11px}
+    .field>label,.date-head{height:32px;min-height:32px;padding-bottom:5px}
+    .field>label,.date-head>label{font-size:13px}
+    .seg.small{width:108px}
+    .seg.small button{font-size:14px}
+    input,select{height:44px;min-height:44px;font-size:16px;padding:8px 10px}
+    .lunar-row{gap:6px}
+    .lunar-row select,.lunar-row input{padding-left:2px;padding-right:2px}
+    .time-row select{padding:8px 18px 8px 4px;background-position:right 5px center}
+    .seg{height:44px;min-height:44px}
+    .seg button{min-height:44px;font-size:16px}
+    .suggestions{max-height:52vh}
+    .summary{margin-top:9px;gap:6px}
+    .chip{padding:4px 10px;font-size:13px}
+    table.pan{--pan-font:clamp(12px,3.55vw,14px)}
+    table.pan th,table.pan td{padding:5px 2px}
+    table.pan tr.head th{padding:6px 2px}
+    table.pan td.rowlabel,table.pan th.rowlabel{width:18%}
+    .xun-stack>span{padding:5px 2px}
+    tr.guan td.result{padding:5px 8px}
+    .gz{--gz-size:clamp(18px,5.6vw,22px)}
+    .actions{margin-top:10px}
+    .actions button{width:100%;min-height:48px;font-size:16px}
+    .copied{width:100%;text-align:center}
+    .gong-grid{gap:6px}
+    .gong{padding:8px 9px;border-radius:10px}
+    .gong .gname{font-size:12px}
+    .gong .ggz{font-size:21px}
+    .gong .gmeta{font-size:11.5px}
+    .steps{padding:4px 14px}
+    .steps ol{padding-left:20px}
+    .steps li{margin:6px 0;font-size:14px}
+  }
+  @media (max-width:340px){
     .gong-grid{grid-template-columns:repeat(2,1fr)}
-    main{padding:12px 10px 34px}
   }
   @media print{
     .input-panel,.actions{display:none}
@@ -230,13 +259,17 @@
     <div class="form-grid">
       <div class="field wide">
         <div class="date-head">
-          <label for="date">出生日期</label>
+          <label for="solarYear">出生日期</label>
           <div class="seg small" role="group" aria-label="公历或农历">
             <button type="button" id="calSolar" aria-pressed="true">公历</button>
             <button type="button" id="calLunar" aria-pressed="false">农历</button>
           </div>
         </div>
-        <input type="date" id="date" value="2026-12-09">
+        <div class="lunar-row" id="solarRow">
+          <input type="number" id="solarYear" value="2026" min="1900" max="2100" step="1" inputmode="numeric" aria-label="公历年">
+          <select id="solarMonth" aria-label="公历月"></select>
+          <select id="solarDay" aria-label="公历日"></select>
+        </div>
         <div class="lunar-row" id="lunarRow" hidden>
           <input type="number" id="lunarYear" value="2026" min="1900" max="2100" step="1" inputmode="numeric" aria-label="农历年">
           <select id="lunarMonth" aria-label="农历月"></select>
@@ -634,8 +667,8 @@ function termTime(targetLon, approxMs){
 function fmtBeijing(ms){
   var d = new Date(ms + 8 * 3600000);
   function p(n){ return (n < 10 ? "0" : "") + n; }
-  return d.getUTCFullYear() + "-" + p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate())
-       + " " + p(d.getUTCHours()) + ":" + p(d.getUTCMinutes());
+  return d.getUTCFullYear() + "年" + (d.getUTCMonth() + 1) + "月" + d.getUTCDate() + "日 "
+       + p(d.getUTCHours()) + ":" + p(d.getUTCMinutes());
 }
 function jdn(y, m, d){
   var a = Math.floor((14 - m) / 12), y2 = y + 4800 - a, m2 = m + 12 * a - 3;
@@ -1020,15 +1053,15 @@ function lunarText(y, mo, d){
 function render(r){
   var inp = r.inp;
   var genderTxt = inp.gender === "male" ? "乾造" : "坤造";
-  var dateTxt = inp.y + "." + pad(inp.mo) + "." + pad(inp.d) + " " + pad(inp.h) + ":" + pad(inp.mi);
-  var tstTxt = r.tst.y + "-" + pad(r.tst.mo) + "-" + pad(r.tst.d) + " " + pad(r.tst.h) + ":" + pad(r.tst.mi);
+  var dateTxt = inp.y + "年" + inp.mo + "月" + inp.d + "日 " + pad(inp.h) + ":" + pad(inp.mi);
+  var tstTxt = r.tst.y + "年" + r.tst.mo + "月" + r.tst.d + "日 " + pad(r.tst.h) + ":" + pad(r.tst.mi);
 
   /* 摘要 chips */
   var chips = [];
   var lunar = lunarText(inp.y, inp.mo, inp.d);
   if (lunar) chips.push("<span class='chip'>农历 <b>" + esc(lunar) + "</b></span>");
   if (inp.calendar === "lunar")
-    chips.push("<span class='chip'>公历 <b>" + inp.y + "-" + pad(inp.mo) + "-" + pad(inp.d) + "</b></span>");
+    chips.push("<span class='chip'>公历 <b>" + inp.y + "年" + inp.mo + "月" + inp.d + "日</b></span>");
   chips.push("<span class='chip'>" + esc(r.jieNow[1]) + "后 · " + esc(r.jieNext[1]) + "前</span>");
   /* 小儿关煞结果只在主盘标红，摘要里不重复 */
   $("summary").innerHTML = chips.join("");
@@ -1465,11 +1498,23 @@ function fillLunarMonths(keepMonth, keepDay){
   fillLunarDays(keepDay);
   return true;
 }
+function fillSolarDays(keepDay){
+  var y = +$("solarYear").value, mo = +$("solarMonth").value;
+  var days = (y >= 1900 && y <= 2100 && mo >= 1 && mo <= 12)
+    ? new Date(y, mo, 0).getDate() : 31;
+  var sel = $("solarDay");
+  sel.innerHTML = "";
+  for (var d = 1; d <= days; d++){
+    var opt = document.createElement("option");
+    opt.value = d; opt.textContent = d + "日";
+    sel.appendChild(opt);
+  }
+  sel.value = String(Math.min(Math.max(keepDay || 1, 1), days));
+}
 function syncLunarFromSolar(){
-  var dv = $("date").value;
-  if (!dv) return;
-  var dp = dv.split("-");
-  var lunar = solarToLunar(+dp[0], +dp[1], +dp[2]);
+  var y = +$("solarYear").value, mo = +$("solarMonth").value, d = +$("solarDay").value;
+  if (!(y >= 1900 && y <= 2100 && mo >= 1 && mo <= 12 && d >= 1)) return;
+  var lunar = solarToLunar(y, mo, d);
   if (!lunar) return;
   $("lunarYear").value = lunar.y;
   fillLunarMonths(lunar.month, lunar.day);
@@ -1480,13 +1525,16 @@ function setCalendar(mode){
     syncLunarFromSolar();
   } else {
     var solar = lunarToSolar(+$("lunarYear").value, $("lunarMonth").value, +$("lunarDay").value);
-    if (solar)
-      $("date").value = solar.y + "-" + pad(solar.mo) + "-" + pad(solar.d);
+    if (solar){
+      $("solarYear").value = solar.y;
+      $("solarMonth").value = String(solar.mo);
+      fillSolarDays(solar.d);
+    }
   }
   calendarMode = mode;
   $("calSolar").setAttribute("aria-pressed", mode === "solar" ? "true" : "false");
   $("calLunar").setAttribute("aria-pressed", mode === "lunar" ? "true" : "false");
-  $("date").hidden = mode === "lunar";
+  $("solarRow").hidden = mode === "lunar";
   $("lunarRow").hidden = mode !== "lunar";
   update();
 }
@@ -1502,10 +1550,11 @@ function readInput(){
     }
     y = solar.y; mo = solar.mo; d = solar.d;
   } else {
-    var dv = $("date").value;
-    if (!dv) return null;
-    var dp = dv.split("-");
-    y = +dp[0]; mo = +dp[1]; d = +dp[2];
+    y = +$("solarYear").value; mo = +$("solarMonth").value; d = +$("solarDay").value;
+    if (!(y >= 1900 && y <= 2100 && mo >= 1 && mo <= 12 && d >= 1 && d <= new Date(y, mo, 0).getDate())){
+      inputError = "公历日期填完整才能排盘（年份限 1900–2100）。";
+      return null;
+    }
   }
   return {
     y:y, mo:mo, d:d, h:+$("hour").value, mi:+$("minute").value,
@@ -1552,7 +1601,16 @@ document.addEventListener("click", function(e){
   if (!$("place").contains(e.target) && !$("placeSuggestions").contains(e.target)
       && !$("placeToggle").contains(e.target)) hideSuggestions();
 });
-["date","hour","minute"].forEach(function(id){
+$("solarYear").addEventListener("input", function(){
+  fillSolarDays(+$("solarDay").value);
+  update();
+});
+$("solarMonth").addEventListener("change", function(){
+  fillSolarDays(+$("solarDay").value);
+  update();
+});
+$("solarDay").addEventListener("change", update);
+["hour","minute"].forEach(function(id){
   $(id).addEventListener("input", update);
   $(id).addEventListener("change", update);
 });
@@ -1607,6 +1665,17 @@ $("copyBtn").addEventListener("click", function(){
   }
   hourSel.value = "0";
   minuteSel.value = "30";
+})();
+/* 公历月：1月–12月；日随年月天数变 */
+(function(){
+  var monthSel = $("solarMonth"), i, opt;
+  for (i = 1; i <= 12; i++){
+    opt = document.createElement("option");
+    opt.value = i; opt.textContent = i + "月";
+    monthSel.appendChild(opt);
+  }
+  monthSel.value = "12";
+  fillSolarDays(9);
 })();
 applyPlace($("place").value);
 syncLunarFromSolar();
